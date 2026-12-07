@@ -1,0 +1,10 @@
+# MATLAB generated output and autosaves
+UR5_Export/
+*.asv
+*.m~
+*.mex*
+slprj/
+*.slxc
+# Local files
+.DS_Store
+Thumbs.db
